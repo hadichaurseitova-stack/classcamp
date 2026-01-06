@@ -1,0 +1,80 @@
+.point {
+  display: flex;
+  justify-content: center;
+  /* align-items: center; */
+  position: relative;
+}
+
+.poin {
+  position: absolute;
+  right: 116px;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+}
+
+.conteiner {
+  width: 1100px;
+  margin: 0 auto;
+}
+
+a {
+  text-decoration: none;
+}
+
+#header {
+  margin-top: 30px;
+  background: #ffffff;
+  /* width: 200px; */
+  /* height: 200px ; */
+}
+
+h4 {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #06060610;
+}
+
+.take {
+  margin: 40px 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  gap: 30px;
+}
+
+body {
+  background-color: #100e14;
+}
+
+h1 {
+  color: #ffffff;
+}
+
+h3 {
+  color: #ffffff;
+}
+
+h5 {
+  color: #ffffff;
+}
+
+p {
+  color: #ffffff;
+}
+
+h1 {
+  color: #070707;
+}
+
+a {
+  color: black;
+}
+
+button {
+  color: black;
+}
